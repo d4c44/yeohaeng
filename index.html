@@ -160,9 +160,10 @@ footer .ko { color: var(--brown); font-size: 28px; }
     <p class="lead">Уютная пиксельная RPG, в которой ты путешествуешь по Корее и учишь корейский с самого первого слога — от хангыля до живых разговоров уровня TOPIK I.</p>
     <div class="cta">
       <a class="btn primary" href="https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-windows.zip">⬇ Скачать для Windows <small>37 МБ</small></a>
+      <a class="btn" href="https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-android.apk">Android <small>75 МБ</small></a>
       <a class="btn" href="https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-linux.tar.gz">Linux <small>27 МБ</small></a>
     </div>
-    <div class="meta">Бесплатно · версия 1.0.0 · без установки · игра на русском, уроки корейского</div>
+    <div class="meta">Бесплатно · версия 1.1.0 · Windows, Android, Linux · игра на русском, уроки корейского</div>
   </div>
 </header>
 
@@ -240,18 +241,25 @@ footer .ko { color: var(--brown); font-size: 28px; }
     <div class="download">
       <div>
         <h2>Скачать и играть</h2>
-        <p class="sub">Игра бесплатная и не требует установки: распакуй архив и запусти.</p>
+        <p class="sub">Игра бесплатная. На компьютере — распакуй архив и запусти, на Android — установи APK.</p>
         <ol class="steps">
           <li>Скачай архив для своей системы.</li>
           <li>Распакуй его в любую папку.</li>
           <li>Windows: запусти <code>Yeohaeng.exe</code>. Linux: <code>tar -xzf Yeohaeng-linux.tar.gz</code>, затем <code>./Yeohaeng.x86_64</code>.</li>
         </ol>
+        <ol class="steps" style="counter-reset: s">
+          <li><b>Android:</b> скачай <code>Yeohaeng-android.apk</code> прямо на телефоне и открой его.</li>
+          <li>Если телефон спросит — разреши браузеру «Установку неизвестных приложений» и нажми «Установить».</li>
+          <li>Играй в горизонтальном режиме: коснись места — идти, коснись человека — поговорить. Кнопка «Назад» открывает меню.</li>
+        </ol>
         <div class="note"><b>Windows SmartScreen</b> может предупредить о неизвестном издателе — у игры нет платной цифровой подписи. Нажми «Подробнее» → «Выполнить в любом случае».</div>
-        <div class="note"><b>Озвучка корейского</b> использует голос системы. Windows: Параметры → Время и язык → Речь → Добавить голоса → 한국어.</div>
+        <div class="note"><b>Озвучка корейского</b> использует голос системы. Windows: Параметры → Время и язык → Речь → Добавить голоса → 한국어. Android: Настройки → Специальные возможности → Синтез речи → установите корейский язык.</div>
       </div>
       <div class="platforms">
-        <div class="platform"><div><div class="os">Windows 10 / 11</div><div class="info">64-bit · 37 МБ · версия 1.0.0</div></div>
+        <div class="platform"><div><div class="os">Windows 10 / 11</div><div class="info">64-bit · 37 МБ · версия 1.1.0</div></div>
           <a class="btn primary" href="https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-windows.zip">⬇ Скачать</a></div>
+        <div class="platform"><div><div class="os">Android 7+</div><div class="info">телефоны и планшеты · 75 МБ · версия 1.1.0</div></div>
+          <a class="btn primary" href="https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-android.apk">⬇ APK</a></div>
         <div class="platform"><div><div class="os">Linux</div><div class="info">x86_64 · 27 МБ · нужен шрифт Noto Sans CJK</div></div>
           <a class="btn" href="https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-linux.tar.gz">⬇ Скачать</a></div>
         <div class="platform"><div><div class="os">Все версии</div><div class="info">история выпусков и список изменений</div></div>
@@ -264,7 +272,7 @@ footer .ko { color: var(--brown); font-size: 28px; }
 
 <footer>
   <div class="wrap">
-    <div><span class="ko">여행</span> Yeohaeng 1.0.0<br>Пиксельная RPG для изучения корейского языка · декабрь 2026 г.</div>
+    <div><span class="ko">여행</span> Yeohaeng 1.1.0<br>Пиксельная RPG для изучения корейского языка · декабрь 2026 г.</div>
     <div>Учебная программа — по учебнику «Корейский язык для казахстанцев 2»<br>(Hwang InKyo, Kim SeonJung, Kim JaeWook, Пак Нелли, Цой Ми Ок).<br>Сделано на движке <a href="https://godotengine.org">Godot</a>.</div>
   </div>
 </footer>

@@ -4,6 +4,6 @@
 
 **Сайт игры:** https://d4c44.github.io/yeohaeng/
 
-**Скачать:** [Windows](https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-windows.zip) · [Linux](https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-linux.tar.gz) · [все версии](https://github.com/d4c44/yeohaeng/releases)
+**Скачать:** [Windows](https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-windows.zip) · [Android](https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-android.apk) · [Linux](https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-linux.tar.gz) · [все версии](https://github.com/d4c44/yeohaeng/releases)
 
 В этом репозитории — страница игры (GitHub Pages) и выпуски для скачивания.

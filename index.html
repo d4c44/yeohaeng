@@ -120,11 +120,29 @@ mark { background: #ffe08a; color: #9a4f00; padding: 0 4px; border-radius: 4px; 
 .note { background: rgba(255,248,236,.12); border-left: 4px solid var(--peach); padding: 10px 14px; border-radius: 8px; font-size: 14px; color: #f3e6f6; margin-top: 10px; }
 code { background: rgba(0,0,0,.25); padding: 1px 6px; border-radius: 5px; font-size: 13px; }
 
+.ico { width: 22px; height: 22px; flex: none; }
+.btn.tg { background: #2aabee; color: #fff; border-color: #1b7fb5; box-shadow: 0 5px 0 #1b7fb5; }
+.btn.tg:hover { background: #45b8f2; }
+.btn.tg .ico circle { fill: #fff; } .btn.tg .ico path { fill: #2aabee; }
+.community { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items: stretch; }
+.community .tgcard { background: linear-gradient(135deg, #2aabee, #1f86c9); color: #fff; border-radius: var(--radius); padding: 30px; box-shadow: var(--shadow); }
+.community .tgcard h3 { margin: 0 0 8px; font-size: 26px; }
+.community .tgcard p { margin: 0 0 20px; opacity: .92; }
+.community .tgcard .btn { background: #fff; color: #1b7fb5; border-color: #fff; box-shadow: 0 5px 0 rgba(0,0,0,.18); font-size: 18px; }
+.authors { display: grid; gap: 14px; }
+.author { display: flex; align-items: center; gap: 14px; background: #fff; border: 2px solid #f0e1c8; border-radius: var(--radius); padding: 16px 20px; box-shadow: var(--shadow); text-decoration: none; color: var(--ink); transition: transform .1s; }
+.author:hover { transform: translateY(-2px); border-color: #d62976; }
+.author .ico { width: 44px; height: 44px; }
+.author b { font-size: 18px; display: block; } .author span { color: var(--muted); font-size: 14px; }
+footer .social { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+footer .social a { display: inline-flex; align-items: center; gap: 6px; color: var(--brown); text-decoration: none; font-weight: 700; }
+footer .social a:hover { color: var(--accent); }
 footer { margin-top: 90px; padding: 40px 0; background: var(--cream2); color: var(--muted); font-size: 14px; }
 footer .wrap { display: flex; gap: 30px; flex-wrap: wrap; justify-content: space-between; }
 footer .ko { color: var(--brown); font-size: 28px; }
 
 @media (max-width: 900px) {
+  .community { grid-template-columns: 1fr; }
   nav .links { display: none; }
   .stats { grid-template-columns: repeat(2, 1fr); }
   .features, .lessons, .gallery { grid-template-columns: 1fr 1fr; }
@@ -147,8 +165,9 @@ footer .ko { color: var(--brown); font-size: 28px; }
   <div class="wrap">
     <a class="brand" href="#top"><img src="img/icon.png" alt=""><span class="ko">여행</span><span>Yeohaeng</span></a>
     <div class="links">
-      <a href="#features">Особенности</a><a href="#play">Как играть</a><a href="#lessons">Уроки</a><a href="#gallery">Скриншоты</a><a href="#download">Установка</a>
+      <a href="#features">Особенности</a><a href="#play">Как играть</a><a href="#lessons">Уроки</a><a href="#gallery">Скриншоты</a><a href="#download">Установка</a><a href="#community">Авторы</a>
     </div>
+    <a class="btn small tg" href="https://t.me/YeohaengCommunity" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2aabee"/><path d="M5.4 11.7l11.3-4.4c.5-.2 1 .1.8.9l-1.9 9c-.1.6-.5.8-1 .5l-2.9-2.1-1.4 1.3c-.2.2-.3.3-.6.3l.2-3 5.4-4.9c.2-.2 0-.3-.3-.1l-6.7 4.2-2.9-.9c-.6-.2-.6-.6.1-.9z" fill="#fff"/></svg>Telegram</a>
     <a class="btn small" href="#download">Скачать</a>
   </div>
 </nav>
@@ -163,7 +182,7 @@ footer .ko { color: var(--brown); font-size: 28px; }
       <a class="btn" href="https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-android.apk">Android <small>75 МБ</small></a>
       <a class="btn" href="https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-linux.tar.gz">Linux <small>27 МБ</small></a>
     </div>
-    <div class="meta">Бесплатно · версия 1.1.0 · Windows, Android, Linux · игра на русском, уроки корейского</div>
+    <div class="meta">Бесплатно · версия 1.2.0 · Windows, Android, Linux · игра на русском, уроки корейского</div>
   </div>
 </header>
 
@@ -250,15 +269,15 @@ footer .ko { color: var(--brown); font-size: 28px; }
         <ol class="steps" style="counter-reset: s">
           <li><b>Android:</b> скачай <code>Yeohaeng-android.apk</code> прямо на телефоне и открой его.</li>
           <li>Если телефон спросит — разреши браузеру «Установку неизвестных приложений» и нажми «Установить».</li>
-          <li>Играй в горизонтальном режиме: коснись места — идти, коснись человека — поговорить. Кнопка «Назад» открывает меню.</li>
+          <li>Играй в горизонтальном режиме: ходи джойстиком слева, говори кнопкой справа (или просто касайся места и людей). Кнопка «Назад» открывает меню.</li>
         </ol>
         <div class="note"><b>Windows SmartScreen</b> может предупредить о неизвестном издателе — у игры нет платной цифровой подписи. Нажми «Подробнее» → «Выполнить в любом случае».</div>
         <div class="note"><b>Озвучка корейского</b> использует голос системы. Windows: Параметры → Время и язык → Речь → Добавить голоса → 한국어. Android: Настройки → Специальные возможности → Синтез речи → установите корейский язык.</div>
       </div>
       <div class="platforms">
-        <div class="platform"><div><div class="os">Windows 10 / 11</div><div class="info">64-bit · 37 МБ · версия 1.1.0</div></div>
+        <div class="platform"><div><div class="os">Windows 10 / 11</div><div class="info">64-bit · 37 МБ · версия 1.2.0</div></div>
           <a class="btn primary" href="https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-windows.zip">⬇ Скачать</a></div>
-        <div class="platform"><div><div class="os">Android 7+</div><div class="info">телефоны и планшеты · 75 МБ · версия 1.1.0</div></div>
+        <div class="platform"><div><div class="os">Android 7+</div><div class="info">телефоны и планшеты · 75 МБ · версия 1.2.0</div></div>
           <a class="btn primary" href="https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-android.apk">⬇ APK</a></div>
         <div class="platform"><div><div class="os">Linux</div><div class="info">x86_64 · 27 МБ · нужен шрифт Noto Sans CJK</div></div>
           <a class="btn" href="https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-linux.tar.gz">⬇ Скачать</a></div>
@@ -270,10 +289,35 @@ footer .ko { color: var(--brown); font-size: 28px; }
   </div>
 </section>
 
+<section id="community">
+  <div class="wrap">
+    <h2><span class="ko">우리</span>Авторы и сообщество</h2>
+    <p class="sub">Игру делают два автора. Подписывайтесь, пишите идеи и находите ошибки — так игра становится лучше.</p>
+    <div class="community">
+      <div class="tgcard">
+        <h3>Поддержать игру в Telegram</h3>
+        <p>Новости и обновления, новые уроки, ответы на вопросы и общение с другими игроками, которые учат корейский. Лучшая поддержка — вступить в канал и рассказать об игре друзьям.</p>
+        <a class="btn" href="https://t.me/YeohaengCommunity" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2aabee"/><path d="M5.4 11.7l11.3-4.4c.5-.2 1 .1.8.9l-1.9 9c-.1.6-.5.8-1 .5l-2.9-2.1-1.4 1.3c-.2.2-.3.3-.6.3l.2-3 5.4-4.9c.2-.2 0-.3-.3-.1l-6.7 4.2-2.9-.9c-.6-.2-.6-.6.1-.9z" fill="#fff"/></svg>t.me/YeohaengCommunity</a>
+      </div>
+      <div class="authors">
+        <a class="author" href="https://www.instagram.com/akhme1ovw/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".65" stop-color="#d62976"/><stop offset="1" stop-color="#962fbf"/></linearGradient></defs><rect width="24" height="24" rx="6.5" fill="url(#igg)"/><rect x="5.2" y="5.2" width="13.6" height="13.6" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.4" cy="7.6" r="1.05" fill="#fff"/></svg><div><b>@akhme1ovw</b><span>автор · Instagram</span></div></a>
+        <a class="author" href="https://www.instagram.com/qurm_7/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6.5" fill="url(#igg)"/><rect x="5.2" y="5.2" width="13.6" height="13.6" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.4" cy="7.6" r="1.05" fill="#fff"/></svg><div><b>@qurm_7</b><span>автор · Instagram</span></div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
-    <div><span class="ko">여행</span> Yeohaeng 1.1.0<br>Пиксельная RPG для изучения корейского языка · декабрь 2026 г.</div>
+    <div><span class="ko">여행</span> Yeohaeng 1.2.0<br>Пиксельная RPG для изучения корейского языка · декабрь 2026 г.</div>
     <div>Учебная программа — по учебнику «Корейский язык для казахстанцев 2»<br>(Hwang InKyo, Kim SeonJung, Kim JaeWook, Пак Нелли, Цой Ми Ок).<br>Сделано на движке <a href="https://godotengine.org">Godot</a>.</div>
+    <div>Авторы
+      <div class="social">
+        <a href="https://www.instagram.com/akhme1ovw/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6.5" fill="url(#igg)"/><rect x="5.2" y="5.2" width="13.6" height="13.6" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.4" cy="7.6" r="1.05" fill="#fff"/></svg>@akhme1ovw</a>
+        <a href="https://www.instagram.com/qurm_7/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6.5" fill="url(#igg)"/><rect x="5.2" y="5.2" width="13.6" height="13.6" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.4" cy="7.6" r="1.05" fill="#fff"/></svg>@qurm_7</a>
+        <a href="https://t.me/YeohaengCommunity" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2aabee"/><path d="M5.4 11.7l11.3-4.4c.5-.2 1 .1.8.9l-1.9 9c-.1.6-.5.8-1 .5l-2.9-2.1-1.4 1.3c-.2.2-.3.3-.6.3l.2-3 5.4-4.9c.2-.2 0-.3-.3-.1l-6.7 4.2-2.9-.9c-.6-.2-.6-.6.1-.9z" fill="#fff"/></svg>Telegram</a>
+      </div>
+    </div>
   </div>
 </footer>
 

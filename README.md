@@ -7,3 +7,8 @@
 **Скачать:** [Windows](https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-windows.zip) · [Android](https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-android.apk) · [Linux](https://github.com/d4c44/yeohaeng/releases/latest/download/Yeohaeng-linux.tar.gz) · [все версии](https://github.com/d4c44/yeohaeng/releases)
 
 В этом репозитории — страница игры (GitHub Pages) и выпуски для скачивания.
+
+## Авторы
+
+- Instagram: [@akhme1ovw](https://www.instagram.com/akhme1ovw/), [@qurm_7](https://www.instagram.com/qurm_7/)
+- Сообщество и поддержка игры: [t.me/YeohaengCommunity](https://t.me/YeohaengCommunity)
